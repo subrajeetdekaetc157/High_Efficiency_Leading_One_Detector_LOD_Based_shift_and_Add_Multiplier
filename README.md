@@ -1,6 +1,5 @@
-# High-Efficiency-Leading-One-Detector-LOD-Based-shift-and-Add-Multiplier-
+# High Efficiency Leading One Detector LOD Based shift and Add Multiplier
 Research Migration of a High-Efficiency Leading-One Detector (LOD) Based shift-and-Add Multiplier 
-# High-Efficiency Leading-One Detector (LOD) Based Shift-and-Add Multiplier
 
 [![FOSSEE IIT Bombay Contribution](https://img.shields.io/badge/FOSSEE%20IIT%20Bombay-Completed%20(Sl.%20No.%20249)-brightgreen)](https://esim.fossee.in/research-migration-project/completed-research-migration)
 [![Language](https://img.shields.io/badge/Language-Verilog%20HDL-blue)](rtl/)
